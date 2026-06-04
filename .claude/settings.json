@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /home/djology/cprune/scripts/new-context.sh 2>/dev/null || true",
+            "statusMessage": "Reserving today's inbox..."
+          }
+        ]
+      }
+    ]
+  }
+}
