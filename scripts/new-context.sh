@@ -7,9 +7,9 @@ DIR="$INBOX/$MONTH"
 
 mkdir -p "$DIR"
 
-# Find next available number
+# Find next available number (skip .done.md files)
 n=1
-while [ -f "$DIR/${MMDD}-$(printf '%02d' $n).md" ]; do
+while [ -f "$DIR/${MMDD}-$(printf '%02d' $n).md" ] || [ -f "$DIR/${MMDD}-$(printf '%02d' $n).done.md" ]; do
   n=$((n + 1))
 done
 
